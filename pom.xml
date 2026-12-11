@@ -85,14 +85,14 @@ under the License.
     </licenses>
 
     <prerequisites>
-        <maven>3.6.3</maven>
+        <maven>3.9.0</maven>
     </prerequisites>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
-        <maven.version>3.10.1</maven.version>
+        <maven.version>3.10.3</maven.version>
         <maven-plugin-plugin.version>3.16.0</maven-plugin-plugin.version>
         <maven-reporting-api.version>4.1.0</maven-reporting-api.version>
         <doxia.version>2.2.0</doxia.version>
@@ -485,8 +485,8 @@ under the License.
                         <configuration>
                             <rules>
                                 <requireMavenVersion>
-                                    <version>3.8.1</version>
-                                    <message>Maven 3.8.1 or later required.</message>
+                                    <version>3.9.0</version>
+                                    <message>Maven 3.9.0 or later required.</message>
                                 </requireMavenVersion>
                             </rules>
                         </configuration>
